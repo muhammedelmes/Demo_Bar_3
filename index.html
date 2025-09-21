@@ -7,8 +7,9 @@
     <title>Bar Chart</title>
     <style>
       .chart-container {
-        width: 800px;
-        height: 550px;
+        width: 100%; /* flexible width */
+        max-width: 800px; /* keep desktop max */
+        aspect-ratio: 800 / 550; /* auto height ratio */
         border: 1px solid #ccc;
         background-color: rgb(251, 192, 151);
         padding: 10px;
@@ -58,3 +59,4 @@
     <script src="bar.js"></script>
   </body>
 </html>
+
